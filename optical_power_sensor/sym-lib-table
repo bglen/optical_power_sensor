@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "optical_power_sensor")(type "KiCad")(uri "${KIPRJMOD}/optical_power_sensor.kicad_sym")(options "")(descr ""))
+)
